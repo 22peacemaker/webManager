@@ -1,0 +1,54 @@
+# Binaries
+bin/
+
+# Build output
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*.bak
+*.tmp
+*.old
+
+# IDE/editor files
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-workspace
+*.sublime-project
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Dependency directories
+vendor/
+
+# Coverage files
+coverage.out
+
+# Test output
+*.coverprofile
+
+# Misc
+*.env
+.env.*
+
+# Ignore build errors log
+tmp/build-errors.log
